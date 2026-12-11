@@ -8,3 +8,6 @@ __pycache__/
 # Local logs & caches
 *.log
 .DS_Store
+# Secrets and local data (never commit)
+.env
+*.db
