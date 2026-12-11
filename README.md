@@ -16,7 +16,7 @@ Official full-stack spiritual e-commerce portal, devotee center, and sacred disc
    - **Community Posts**: Direct feeds from `https://www.youtube.com/@Rushivani/posts` with auto CDN images and clickable post links.
    - **Shorts Grid**: Dynamic feed with automatic high-res thumbnails (`hqdefault.jpg`) and direct short links.
    - **Pravachanams & Discourses**: Clickable videos with an inline HD modal player or direct YouTube viewing.
-3. **Professional Admin Dashboard (`admin` / `datta123`)**:
+3. **Professional Admin Dashboard**:
    - **Orders & Transactions**: View all devotee orders with UTR numbers, toggle payment verification (`PAID & VERIFIED`), and 1-click WhatsApp messaging.
    - **Items & Rates Management**: Live inline price/rate editor ("Save ₹"), new product addition, and item deletion.
    - **Devotee Issues**: View helpdesk tickets, contact devotees via WhatsApp, and resolve issues.
